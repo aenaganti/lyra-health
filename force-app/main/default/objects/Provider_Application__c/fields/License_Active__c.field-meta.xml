@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>License_Active__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Reflects the license_active flag returned from the external Credentialing API.</description>
+    <label>License Active</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

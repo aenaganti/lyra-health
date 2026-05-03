@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Identity_And_Npi</fullName>
+    <active>true</active>
+    <description>Replaces schema-level required on name, email, and NPI so field-level security can be granted via permission sets.</description>
+    <errorConditionFormula>ISBLANK(First_Name__c) || ISBLANK(Last_Name__c) || ISBLANK(Email__c) || ISBLANK(NPI_Number__c)</errorConditionFormula>
+    <errorMessage>First name, last name, email, and NPI are required.</errorMessage>
+</ValidationRule>

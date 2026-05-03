@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All_records</fullName>
+    <columns>NAME</columns>
+    <columns>Account__c</columns>
+    <columns>Email__c</columns>
+    <columns>License_Active__c</columns>
+    <columns>NPI_Number__c</columns>
+    <columns>Risk_Tier__c</columns>
+    <columns>Status__c</columns>
+    <columns>Verification_ID__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All records</label>
+</ListView>
